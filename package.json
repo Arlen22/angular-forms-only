@@ -1,0 +1,32 @@
+{
+  "name": "angular-forms-only",
+  "version": "1.0.1",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "require": "./dist/dev/index.cjs",
+      "import": "./dist/dev/index.js"
+    },
+    "./prod": {
+      "types": "./src/index.ts",
+      "require": "./dist/prod/index.cjs",
+      "import": "./dist/prod/index.js"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup"
+  },
+  "author": "Arlen22",
+  "license": "MIT-style https://angular.dev/license",
+  "description": "",
+  "dependencies": {
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3"
+  }
+}
